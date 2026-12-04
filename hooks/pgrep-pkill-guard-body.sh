@@ -94,9 +94,7 @@ for guard_part in "${GUARD_PARTS[@]}"; do
     # An unreadable part is an install problem. A part that IS there but did
     # not define its paired name is either a parse error inside it or a
     # GUARD_PARTS row naming a function that no longer exists -- the rename
-    # hazard .ci/check-guard-parts exists to catch at lint time. The old
-    # single message said "missing or failed to load" for both, which for a
-    # stale row is simply false: the file loaded perfectly well.
+    # hazard .ci/check-guard-parts exists to catch at lint time.
     #
     # `source`'s own status cannot tell them apart -- it yields the status of
     # the part's LAST top-level command, which is the whole reason this loop

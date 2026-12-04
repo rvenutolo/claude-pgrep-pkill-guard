@@ -644,9 +644,9 @@ function loader_probe() {
   # The rename hazard, from the guard's own side. Every part here is intact --
   # only the loader's row for classify.sh names a function nothing defines,
   # which is exactly what a rename that missed the table leaves behind. The
-  # reader must be sent to the row, not to the file: the old single message
-  # said "lib/classify.sh is missing or failed to load", and the file had
-  # loaded perfectly well. .ci/check-guard-parts catches this at lint time;
+  # reader must be sent to the row, not to the file: a row naming a missing
+  # function must not be reported as a missing or unloadable file, because the
+  # file loaded fine. .ci/check-guard-parts catches this at lint time;
   # this case pins what happens when it reaches runtime anyway.
   #
   # A short flag only where macOS has no long form, on purpose, and POSIX sed

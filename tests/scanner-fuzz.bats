@@ -41,9 +41,9 @@
 # SAFETY: the catalogue holds BARE WORDS -- `pgrep`, `pkill`, `.output` -- and
 # never a full invocation. Nothing here runs a shell on generated input, and
 # nothing writes generated input to a file that is later executed; it is only
-# ever piped to `awk`. This is the project's standing rule and it has an incident
-# behind it: on 2026-08-26 a broad pattern-kill used as heredoc filler terminated
-# the author's X session. Same signal, zero blast radius.
+# ever piped to `awk`. This is the project's standing rule: a broad pattern-kill
+# used as heredoc filler can terminate the X session. Same signal, zero blast
+# radius.
 #
 # --- Determinism and the RANDOM caveat --------------------------------------
 #

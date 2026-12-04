@@ -255,8 +255,8 @@ jobs:
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9  # v7.0.2
         # Not `if: failure()`, unlike the gate's JUnit upload: the coverage
         # figures ARE the deliverable, wanted on every green run. The HTML is
-        # ~1.4 MB and is the part worth reading -- the per-line hit counts,
-        # which the job summary's single percentage cannot carry.
+        # the part worth reading -- the per-line hit counts, which the job
+        # summary's single percentage cannot carry.
         with:
           name: coverage-html
           path: ${{ runner.temp }}/coverage

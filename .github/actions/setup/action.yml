@@ -5,7 +5,7 @@ description: Install Nix and restore the Nix store cache.
 runs:
   using: composite
   steps:
-    - uses: DeterminateSystems/determinate-nix-action@4b040423529d49b1a19ba918742e0aa9aa95031a  # v3.24.3
+    - uses: DeterminateSystems/determinate-nix-action@d807decd753207f0fad037e6bef17ded35c92b04  # v3.24.5
       with:
         # Turns off the installer's diagnostics. They go to
         # install.determinate.systems, the host the installer is downloaded from,

@@ -63,4 +63,4 @@ runs:
         echo "BATS_LIB_PATH=${libdir}" >> "${GITHUB_ENV}"
       env:
         # renovate: datasource=git-refs depName=bats-core/bats-core
-        BATS_CORE_SHA: '8b3fb2506ec35ab5c5ad63be2494041b829bd881'
+        BATS_CORE_SHA: '5b252c171df0478e620ee30035c4bd1c347fbfad'
